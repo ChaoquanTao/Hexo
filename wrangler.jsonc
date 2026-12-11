@@ -1,10 +1,17 @@
 {
   // Cloudflare Workers 项目名
   "name": "blog",
+  "main": "./worker/index.js",
   "compatibility_date": "2025-06-19",
   // Hexo 生成的静态文件目录，Cloudflare 直接托管这里的内容
   "assets": {
-    "directory": "./public"
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  // Umami 公开配置（敏感的 UMAMI_API_TOKEN 存在 Cloudflare Workers Secret 中）
+  "vars": {
+    "UMAMI_URL": "https://umami-three-rust.vercel.app",
+    "UMAMI_WEBSITE_ID": "c3bf9e9b-151c-412d-a3b3-93c446a96d60"
   },
   // 自定义域名（zone 已在本账号的 Cloudflare 上），部署时自动绑定 DNS + SSL
   "routes": [

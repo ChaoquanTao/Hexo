@@ -16,7 +16,7 @@
       <div><dt>发布</dt><dd><time datetime="<%= date_xml(page.date) %>"><%= date(page.date, 'YYYY 年 M 月 D 日') %></time></dd></div>
       <div><dt>阅读</dt><dd><%= minutes %> 分钟</dd></div>
       <% if (cats.length) { %><div><dt>分类</dt><dd><% cats.forEach(function (c) { %><a href="<%- url_for(c.path) %>"><%= c.name %></a><% }) %></dd></div><% } %>
-      <div><dt>浏览</dt><dd><span class="waline-pageview-count" data-path="" data-waline="<%= JSON.stringify({ serverURL: theme.waline.serverURL, js: theme.waline.js }) %>">–</span> 次</dd></div>
+      <div><dt>浏览</dt><dd><span id="page-pv">–</span> 次</dd></div>
     </dl>
   </header>
 

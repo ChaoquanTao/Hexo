@@ -40,9 +40,9 @@ links:
 
 since: 2017
 
-# Waline 评论 + 浏览量（服务端在 Vercel + Neon）
+# Waline 评论（服务端在 Vercel + Neon；文章浏览量已迁移至 Umami）
 waline:
-  comment: false   # 关闭评论区；文章浏览量仍由 Waline 统计。改成 true 即可重新开启
+  comment: false   # 关闭评论区；改成 true 即可重新开启
   serverURL: https://blog-comment-pi-navy.vercel.app
   js: https://unpkg.com/@waline/client@2.15.8/dist/waline.js
   css: https://unpkg.com/@waline/client@2.15.8/dist/waline.css
@@ -50,5 +50,5 @@ waline:
   meta: [nick, mail, link]
   requiredMeta: [nick]
 
-# 站点 PV/UV（Vercount，兼容不蒜子的元素 id）
-vercount: https://cn.vercount.one/js
+# 全站 PV/UV + 单篇浏览量（Umami，通过 Cloudflare Worker 同域反代 /u/* 与 /api/stats，历史基数见 worker/baseline.json）
+umami: true

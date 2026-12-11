@@ -209,12 +209,35 @@
     });
   }
 
-  /* Waline 评论 + 浏览量 */
+  /* Umami 统计（全站 PV/UV + 单篇浏览量，由 Cloudflare Worker /api/stats 提供并叠加历史基数） */
+  var sitePvEl = $('#site-pv'), siteUvEl = $('#site-uv'), pagePvEl = $('#page-pv');
+  if (sitePvEl || siteUvEl || pagePvEl) {
+    var statsUrl = '/api/stats' + (pagePvEl ? '?path=' + encodeURIComponent(location.pathname) : '');
+    fetch(statsUrl).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      if (!d) return;
+      if (d.site) {
+        if (sitePvEl && typeof d.site.pv === 'number') {
+          sitePvEl.textContent = d.site.pv;
+          var pvWrap = $('#site-pv-wrap');
+          if (pvWrap) pvWrap.style.display = '';
+        }
+        if (siteUvEl && typeof d.site.uv === 'number') {
+          siteUvEl.textContent = d.site.uv;
+          var uvWrap = $('#site-uv-wrap');
+          if (uvWrap) uvWrap.style.display = '';
+        }
+      }
+      if (pagePvEl && d.page && typeof d.page.pv === 'number') {
+        pagePvEl.textContent = d.page.pv;
+      }
+    }).catch(function () {});
+  }
+
+  /* Waline 评论（仅在开启评论区时按需加载） */
   var wl = $('#waline');
   if (wl) {
     var cfg = JSON.parse(wl.dataset.config);
     var path = decodeURI(location.pathname);
-    $$('.waline-pageview-count').forEach(function (el) { el.dataset.path = path; });
     var start = function () {
       loadCss(cfg.css);
       loadScript(cfg.js).then(function () {
@@ -222,28 +245,17 @@
         window.Waline.init({
           el: '#waline', serverURL: cfg.serverURL, path: path,
           meta: cfg.meta, requiredMeta: cfg.requiredMeta,
-          pageview: true, comment: true,
+          pageview: false, comment: true,
           locale: { placeholder: cfg.placeholder }
         });
       }, function () { wl.innerHTML = '<p class="loading">评论加载失败，请稍后刷新重试。</p>'; });
     };
-    // 进入视口附近再加载，首屏不被评论脚本拖慢；但浏览量要在首屏就计数，所以最多等 2.5 秒
     var started = false;
     var go = function () { if (!started) { started = true; start(); } };
     if ('IntersectionObserver' in window) {
       new IntersectionObserver(function (es, ob) { if (es[0].isIntersecting) { ob.disconnect(); go(); } }, { rootMargin: '600px' }).observe(wl);
       setTimeout(go, 2500);
     } else go();
-  } else {
-    // 评论区关闭时只统计并显示浏览量
-    var pvs = $$('.waline-pageview-count[data-waline]');
-    if (pvs.length) {
-      var pcfg = JSON.parse(pvs[0].dataset.waline), ppath = decodeURI(location.pathname);
-      pvs.forEach(function (el) { el.dataset.path = ppath; });
-      loadScript(pcfg.js).then(function () {
-        window.Waline.pageviewCount({ serverURL: pcfg.serverURL, path: ppath });
-      }, function () {});
-    }
   }
 
   /* 搜索：/ 打开，读取 hexo-generator-json-content 生成的 content.json */
