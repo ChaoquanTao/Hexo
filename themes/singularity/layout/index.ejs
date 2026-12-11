@@ -2,7 +2,7 @@
 <div class="col home">
   <section class="hero">
     <h1 class="h-title"><%= theme.hero.title %></h1>
-    <p class="h-dek"><%= theme.hero.dek %></p>
+    <% if (theme.hero.dek) { %><p class="h-dek"><%= theme.hero.dek %></p><% } %>
     <p class="h-more"><a href="<%- url_for(theme.hero.more.url) %>"><%= theme.hero.more.text %></a><span><%= posts.length %> 篇文章 · 始于 <%= posts.length ? posts[posts.length - 1].date.year() : theme.since %></span></p>
   </section>
   <figure class="sg-wrap"><%- singularity_svg() %></figure>
