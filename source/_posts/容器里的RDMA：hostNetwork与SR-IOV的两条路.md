@@ -6,6 +6,7 @@ tags:
   - Kubernetes
   - 分布式训练
   - 网络
+abbrlink: "d34b30e2"
 ---
 
 # 容器里的 RDMA：从内核旁路到 hostNetwork 与 SR-IOV

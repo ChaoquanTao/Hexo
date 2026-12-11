@@ -4,6 +4,7 @@ date: 2019-01-12 20:49:24
 updated: 2019-01-12 20:49:24
 tags: Java
 categories: Java
+abbrlink: "aca51bf2"
 ---
 
 ### 魔数

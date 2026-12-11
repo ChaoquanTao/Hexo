@@ -4,6 +4,7 @@ date: 2019-09-17 14:56:35
 updated: 2019-09-17 14:56:35
 tags: Lock
 categories: Java
+abbrlink: "b58d04b8"
 ---
 
 >  ReentrantLock, 从名字来看，可重入锁，今天来看下它的具体实现。

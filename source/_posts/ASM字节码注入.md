@@ -3,6 +3,7 @@ title: ASM字节码
 date: 2020-08-30 13:00:00
 categories: Java
 tags: ASM
+abbrlink: "7a49f4d0"
 ---
 
 > 写这篇文章是因为在开水团实习的时候的一个项目用到了这个技术，在这里重新做下总结和梳理。

@@ -3,6 +3,7 @@ title: Java中的synchronized关键字
 date: 2019-09-13 16:51:50
 tags: 关键字
 categories: Java
+abbrlink: "fd3e414e"
 ---
 
 本文主要从两个方面讲解synchronized关键字，第一个是用法，第二个是原理，即为什么synchronized关键字能够保持线程同步。

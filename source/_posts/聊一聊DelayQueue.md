@@ -2,6 +2,7 @@
 title: 聊一聊DelayQueue
 date: 2022-07-06 23:00:00
 categories: Java
+abbrlink: "1862f46c"
 ---
 
 > `DelayQueue`作为延时队列，有很多应用场景，今天主要来聊一下它的原理、优缺点以及应用场景。

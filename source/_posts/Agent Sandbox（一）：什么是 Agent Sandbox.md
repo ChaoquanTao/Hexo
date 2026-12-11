@@ -8,6 +8,7 @@ tags:
   - Kubernetes
   - 云原生
   - 安全隔离
+abbrlink: "e6c753db"
 ---
 
 # Agent Sandbox（一）：什么是 Agent Sandbox

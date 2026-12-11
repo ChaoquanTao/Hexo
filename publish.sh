@@ -35,6 +35,23 @@ for f in "$VAULT"/*.md; do
     fi
     base="$(basename "$f")"
     dest="${base#[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]-}"   # 去掉 YYYYMMDD- 前缀
+    # 若文章尚未设置 abbrlink，自动按文件名生成 8 位短十六进制 ID 并写回 vault，固定为 /p/<abbrlink>/ 短链接
+    if ! awk 'NR>1 && /^---[[:space:]]*$/ {exit} NR>1 && /^abbrlink:[[:space:]]*[^[:space:]]/ {found=1} END {exit !found}' "$f"; then
+      abbrlink="$(printf '%s' "${dest%.md}" | shasum -a 256 | cut -c1-8)"
+      node -e '
+        const fs = require("fs");
+        const p = process.argv[1], id = process.argv[2];
+        const raw = fs.readFileSync(p, "utf8");
+        const eol = raw.includes("\r\n") ? "\r\n" : "\n";
+        const lines = raw.split(/\r?\n/);
+        const end = lines.indexOf("---", 1);
+        if (end > 0) {
+          lines.splice(end, 0, "abbrlink: \"" + id + "\"");
+          fs.writeFileSync(p, lines.join(eol), "utf8");
+        }
+      ' "$f" "$abbrlink"
+      echo "  自动生成 abbrlink: $base -> /p/$abbrlink/"
+    fi
     cp "$f" "$POSTS/$dest"
     n=$((n + 1))
   else

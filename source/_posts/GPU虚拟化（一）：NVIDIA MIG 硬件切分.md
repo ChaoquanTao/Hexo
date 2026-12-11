@@ -7,6 +7,7 @@ tags:
   - NVIDIA
 categories: 云原生
 title: GPU虚拟化（一）：NVIDIA MIG 硬件切分
+abbrlink: "ddb525ec"
 ---
 
 ## 一、一个让人肉疼的问题：80GB 的卡，只用了 8GB

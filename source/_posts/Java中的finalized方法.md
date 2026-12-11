@@ -4,6 +4,7 @@ date: 2019-10-27 15:31:44
 updated: 2019-10-27 15:31:44
 tags: finalize
 categories: Java
+abbrlink: "38c4a56c"
 ---
 
 ### finalize是什么

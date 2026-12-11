@@ -3,6 +3,7 @@ title: Java中的类卸载
 date: 2020-09-06 12:00:00
 categories: Java
 tags: 类卸载
+abbrlink: "ae680b93"
 ---
 
 #### 为什么会有类卸载一说

@@ -4,6 +4,7 @@ date: 2019-09-17 20:55:18
 updated: 2019-09-17 20:55:18
 tags: volatile
 categories: Java
+abbrlink: "28153681"
 ---
 
 本文需要了解：Java内存模型

@@ -4,6 +4,7 @@ date: 2019-12-23 16:08:26
 updated: 2019-12-23 16:08:26
 tags: TCP/IP
 categories: 网络
+abbrlink: "b62e12d5"
 ---
 
 在讨论TCP的三次握手与四次挥手之前，首先我们需要了解TCP报文格式：

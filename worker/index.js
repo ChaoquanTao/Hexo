@@ -1,4 +1,5 @@
 import baseline from './baseline.json' with { type: 'json' };
+import redirects from './redirects.json' with { type: 'json' };
 
 // 2024-01-01T00:00:00Z — safe positive startAt timestamp for all Umami versions
 const STATS_START_AT = 1704067200000;
@@ -253,6 +254,16 @@ export default {
     }
     if (pathname === '/u/api/send' && request.method === 'POST') {
       return handleSendProxy(request, env);
+    }
+
+    if (request.method === 'GET' || request.method === 'HEAD') {
+      const decoded = decodePath(pathname);
+      const target =
+        redirects[decoded] ||
+        redirects[decoded.endsWith('/') ? decoded : `${decoded}/`];
+      if (target) {
+        return Response.redirect(new URL(target, url.origin).toString(), 301);
+      }
     }
 
     return env.ASSETS.fetch(request);

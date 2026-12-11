@@ -4,6 +4,7 @@ date: 2019-12-02 11:28:28
 updated: 2019-12-02 11:28:28
 tags: 并发
 categories: Java
+abbrlink: "61fcef5c"
 ---
 
 #### `CountDownLatch`

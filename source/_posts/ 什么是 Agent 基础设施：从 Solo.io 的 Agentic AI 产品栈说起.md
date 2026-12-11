@@ -10,6 +10,7 @@ tags:
   - kagent
   - agentgateway
   - 云原生
+abbrlink: "6a60a67f"
 ---
 
 # 什么是 Agent 基础设施：从 Solo.io 的 Agentic AI 产品栈说起

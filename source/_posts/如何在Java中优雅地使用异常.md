@@ -3,6 +3,7 @@ title: 如何在Java中优雅地使用异常
 categories: Java
 tags: 异常
 date: 2023-03-05 12:00:00
+abbrlink: "ab96c77a"
 ---
 
 > 本文会简单介绍Java异常的分类， 以及在使用异常过程中的一些注意事项。

@@ -2,6 +2,7 @@
 title: 一次Kubernetes升级引发的Device Plugin注册失败
 date: 2026-05-29 12:00:00
 categories: Kubernetes
+abbrlink: "cdae9f0c"
 ---
 
 

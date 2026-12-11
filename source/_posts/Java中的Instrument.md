@@ -3,6 +3,7 @@ title: Java中的Instrumentation
 date: 2020-09-04 22:00:00
 categories: Java
 tags: Instrument
+abbrlink: "aafdb97d"
 ---
 
 #### 前言

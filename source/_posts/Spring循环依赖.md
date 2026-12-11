@@ -3,6 +3,7 @@ title: Spring循环依赖
 date: 2020-02-18 13:13:01
 tags: Spring
 categories: Spring
+abbrlink: "a2190ee4"
 ---
 
 要谈Spring循环依赖，首先要知道Spring何时进行依赖注入。在以前的文章中我们有提到，IoC容器初始化时，要经历BeanDefinition的Resource定位，BeanDefinition的载入解析以及BeanDefinition在IoC容器中的注册，经过上述过程后，IoC容器的初始化就完成了，里面的BeanDefinition也有了，然后才发生依赖注入。而循环依赖就是在依赖注入过程中发生的A依赖于B而B有依赖于A的现象。

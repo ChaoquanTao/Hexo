@@ -4,6 +4,7 @@ date: 2019-07-04 14:45:10
 updated: 2019-07-04 14:45:10
 tags:
 categories: java
+abbrlink: "9bb92e93"
 ---
 
 `synchronized`关键字可以用来修饰方法，也可以用来修饰代码块，但是底层的实现有所不同。对于同步方法，JVM采用`ACC_SYNCHRONIZED`标记符来实现同步。 对于同步代码块。JVM采用`monitorenter`、`monitorexit`两个指令来实现同步。

@@ -4,6 +4,7 @@ date: 2019-11-06 16:47:54
 updated: 2019-11-06 16:47:54
 tags: MySQL
 categories: 数据库
+abbrlink: "25e2479d"
 ---
 
 提到MySQL索引，都会讲到B树和B+树，今天来梳理一下。

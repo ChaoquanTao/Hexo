@@ -4,6 +4,7 @@ date: 2019-12-05 11:25:22
 updated: 2019-12-05 11:25:22
 tags: 并发
 categories: Java
+abbrlink: "5964389d"
 ---
 
 > 最近发现JUC包里除了`AtomicLong`外还有`LongAdder`，所以打算研究一下它俩的异同。

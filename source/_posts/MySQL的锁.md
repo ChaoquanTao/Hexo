@@ -4,6 +4,7 @@ date: 2020-01-06 11:12:07
 updated: 2020-01-06 11:12:07
 tags: MySQL
 categories: 数据库
+abbrlink: "1a2575c7"
 ---
 
 先看锁的分类：

@@ -2,6 +2,7 @@
 title: 聊一聊限流之guava限流器
 date: 2022-10-22 18:00:00
 categories: Java
+abbrlink: "2da4a2e4"
 ---
 
 ### 前言

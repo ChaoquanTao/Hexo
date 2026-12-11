@@ -4,6 +4,7 @@ date: 2019-10-17 13:47:12
 updated: 2019-10-17 13:47:12
 tags: Lock
 categories: Java
+abbrlink: "54ba112f"
 ---
 
 `AbstractQueuedSynchronizer`  简写`AQS`, 队列同步器，是用来构建锁或者其他同步组件的基础框架，`Lock`接口的实现，如`ReentrantLock`等都有它的身影，都是通过它来实现线程同步的。从名字可以看出，首先它是个同步器，其次它里面还有个队列。

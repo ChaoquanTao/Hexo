@@ -4,6 +4,7 @@ date: 2019-11-12 13:26:50
 updated: 2019-11-12 13:26:50
 tags: Lock
 categories: Java
+abbrlink: "fbe8c86d"
 ---
 
 > 前面的文章中，我们了解了Java中的`Lock`接口，以及相关的实现类`ReentrantLock`、`ReentrantReadWriteLock`。它们都是通过聚合一个`AQS`来实现的。同时讨论了为什么有了`Synchronized`关键字之后还要有`Lock`。

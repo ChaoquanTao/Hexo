@@ -3,6 +3,7 @@ title: 从建造者模式看自限定泛型
 categories: Java
 tags: 泛型
 date: 2022-05-22 21:00:00
+abbrlink: "60e37685"
 ---
 
 ### 基本用法

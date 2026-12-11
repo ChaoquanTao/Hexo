@@ -4,6 +4,7 @@ date: 2019-11-02 20:04:31
 updated: 2019-11-02 20:04:31
 tags: Spring
 categories: 框架
+abbrlink: "8e6c1118"
 ---
 
 本文开门见山，直接讨论Spring `IoC`容器的初始化过程。

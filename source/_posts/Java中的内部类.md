@@ -4,6 +4,7 @@ date: 2019-10-22 08:25:54
 updated: 2019-10-22 08:25:54
 tags: 内部类
 categories: Java
+abbrlink: "f92c1822"
 ---
 
 ### 分类

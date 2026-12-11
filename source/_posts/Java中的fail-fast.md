@@ -4,6 +4,7 @@ date: 2019-09-29 19:32:50
 updated: 2019-09-29 19:32:50
 tags: fail fast
 categories: Java
+abbrlink: "0e351218"
 ---
 
 不知道到大家在操作Java集合类的时候有没有遇到过`ConcurrentModificationException`异常，反正我是遇到过，今天就来聊一下这个异常的缘起缘灭。

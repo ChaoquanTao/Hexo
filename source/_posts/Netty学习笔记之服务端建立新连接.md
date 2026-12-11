@@ -3,6 +3,7 @@ title: Netty学习笔记之服务端建立新连接
 categories: Java
 tags: Netty
 date: 2022-04-05 16:00:00
+abbrlink: "10a98466"
 ---
 
 ### 前情提要

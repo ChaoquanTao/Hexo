@@ -3,6 +3,7 @@ title: java虚拟机
 date: 2019-03-04 21:43:50
 tags: Java虚拟机
 categories: Java
+abbrlink: "9ca32893"
 ---
 
 ### Java内存模型

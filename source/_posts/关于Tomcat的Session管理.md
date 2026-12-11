@@ -2,6 +2,7 @@
 title: Tomcat Session管理
 date: 2021-06-06 14:00:00
 categories: Java
+abbrlink: "5efaf5f4"
 ---
 
 >Hey what's up guys. 有好长一段时间没写博客了，最近也是来上海一个多月难得的一个周末，所以写点东西吧。

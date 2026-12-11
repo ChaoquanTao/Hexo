@@ -2,6 +2,7 @@
 title: "FUSE: 让文件系统工作在用户空间"
 date: 2026-06-16
 categories: 操作系统
+abbrlink: "17ab5cd5"
 ---
 
 # FUSE: 让文件系统工作在用户空间

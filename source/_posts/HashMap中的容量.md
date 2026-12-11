@@ -4,6 +4,7 @@ date: 2019-10-08 20:16:14
 updated: 2019-10-08 20:16:14
 tags: HashMap
 categories: Java
+abbrlink: "47b963aa"
 ---
 
 ### 为什么建议初始化容量

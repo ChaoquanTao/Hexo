@@ -4,6 +4,7 @@ date: 2019-07-11 15:26:23
 updated: 2019-07-11 15:26:23
 tags: 反射
 categories: Java
+abbrlink: "fa351029"
 ---
 
 写这篇文章主要想讲两个问题：

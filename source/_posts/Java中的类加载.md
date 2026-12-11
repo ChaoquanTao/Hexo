@@ -4,6 +4,7 @@ date: 2019-09-24 19:10:35
 updated: 2019-09-24 19:10:35
 tags: 类加载
 categories: Java
+abbrlink: "edc7e10f"
 ---
 
 > 本文主要讨论两个问题：何时类加载？如何类加载？

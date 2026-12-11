@@ -4,6 +4,7 @@ date: 2019-10-08 20:50:13
 updated: 2019-10-08 20:50:13
 tags: HashMap
 categories: Java
+abbrlink: "1c430427"
 ---
 
 在`HashMap`,`HashTable`和`ConcurrentHashMap`中，`hash()`方法主要是拿来做定位，即通过对key进行散列，从而确定这个entry的存储位置。但是为了避免发生碰撞，java中的hash方法还是有许多细节操作的。

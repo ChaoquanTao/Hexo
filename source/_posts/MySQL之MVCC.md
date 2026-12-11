@@ -4,6 +4,7 @@ date: 2020-01-05 20:53:07
 updated: 2020-01-05 20:53:07
 tags: MySQL
 categories: 数据库
+abbrlink: "de5b6195"
 ---
 
 讨论MySQL的MVCC的同时还应该讨论MySQL中的锁，不过本文先就MVCC进行讨论。

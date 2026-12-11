@@ -3,6 +3,7 @@ title: Redis持久化
 date: 2020-02-05 13:54:18
 tags: redis
 categories: 数据库
+abbrlink: "caaca393"
 ---
 
 最近自己做的项目中用到了redis, 特此记录一下redis的持久化相关内容。

@@ -4,6 +4,7 @@ date: 2019-09-04 14:08:30
 updated: 2019-09-04 14:08:30
 tags: class文件
 categories: Java
+abbrlink: "7582d286"
 ---
 
 Java常量池分为字符串常量池，class常量池和运行时常量池。本文主要讲class常量池。

@@ -2,6 +2,7 @@
 title: 分享一个Python进程池的“坑”
 date: 2023-12-16 12:00:00
 categories: Python
+abbrlink: "d0268158"
 ---
 
 ### 背景

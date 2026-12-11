@@ -3,6 +3,7 @@ title: java多线程
 date: 2019-01-20 12:56:25
 tags: 多线程
 categories: Java
+abbrlink: "331cf7ca"
 ---
 
 ### Threadlocal

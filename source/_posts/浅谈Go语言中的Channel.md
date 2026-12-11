@@ -2,6 +2,7 @@
 title: 浅谈Go语言中的Channel
 date: 2026-05-03 12:00:00
 categories: Go
+abbrlink: "2d46ee35"
 ---
 
 #### 1. 根本问题：并发程序如何安全地共享数据？

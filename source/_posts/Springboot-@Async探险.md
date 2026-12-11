@@ -3,6 +3,7 @@ title: Springboot @Async探险
 date: 2020-12-02 17:30:00
 tags: async
 categories: Java
+abbrlink: "4041f9f5"
 ---
 
 #### 从业务说起，用到了`@Async`

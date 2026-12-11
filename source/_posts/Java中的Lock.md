@@ -4,6 +4,7 @@ date: 2019-10-16 10:05:07
 updated: 2019-10-16 10:05:07
 tags: Lock
 categories: Java
+abbrlink: "7d48c243"
 ---
 
 > Lock是JUC包中的一个接口，是在`synchronized`关键字之后出现的，用来提供锁的功能，本文主要讨论Lock接口以及其实现类，以及为什么有了synchronized关键字了还要有Lock.

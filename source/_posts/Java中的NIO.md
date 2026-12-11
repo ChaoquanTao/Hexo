@@ -4,6 +4,7 @@ title: Java中的NIO
 date: 2019-07-17 16:30:42
 tags: IO
 categories: Java
+abbrlink: "8fc8ff98"
 ---
 
 NIO(Non-Blocking IO，非阻塞同步IO)是Jdk 1.4后提出的新技术，为什么要提出这个技术呢？是为了解决什么问题呢？

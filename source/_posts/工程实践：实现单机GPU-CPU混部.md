@@ -6,6 +6,7 @@ tags:
   - GPU
   - NUMA
 categories: 云原生
+abbrlink: "f4c72031"
 ---
 
 # 工程实践：实现单机 GPU/CPU 混部

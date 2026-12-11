@@ -4,6 +4,7 @@ date: 2019-12-13 21:30:46
 updated: 2019-12-13 21:30:46
 tags: JVM
 categories: Java
+abbrlink: "6fa1ce6a"
 ---
 
 > 最近在重新看JVM的内容，这篇文章重新梳理一下垃圾回收中的相关内容。

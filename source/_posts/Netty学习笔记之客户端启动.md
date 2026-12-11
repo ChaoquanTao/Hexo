@@ -3,6 +3,7 @@ title: Netty学习笔记之客户端启动
 date: 2022-04-04 10:00:00
 categories: Java
 tags: Netty
+abbrlink: "9adbec6c"
 ---
 
 在上一篇文章中，讨论了netty服务端启动的大概流程，这篇文章将会继续看下客户端启动流程。

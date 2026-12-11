@@ -11,6 +11,7 @@ tags:
   - MCP
   - Kubernetes
   - 云原生
+abbrlink: "b7831fa6"
 ---
 
 # Agent Sandbox（三）：生产级 Agent 架构体系，以 kagent 与 agent-sandbox 为例

@@ -4,6 +4,7 @@ date: 2019-09-13 10:08:56
 updated: 2019-09-13 10:08:56
 tags: 锁
 categories: Java
+abbrlink: "f330af1a"
 ---
 
 本文转自：[[不可不说的Java“锁”事](https://tech.meituan.com/2018/11/15/java-lock.html)](<https://tech.meituan.com/2018/11/15/java-lock.html>)

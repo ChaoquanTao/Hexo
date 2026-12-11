@@ -6,6 +6,7 @@ tags:
   - Kubernetes
   - Controller
   - Go
+abbrlink: "3622e8e5"
 ---
 
 # level-trigger OR edge-trigger，谈谈 Kubernetes controller 的开发范式

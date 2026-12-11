@@ -4,6 +4,7 @@ date: 2019-10-31 09:40:05
 updated: 2019-10-31 09:40:05
 tags: 泛型
 categories: Java
+abbrlink: "306ca2a7"
 ---
 
 ### 为什么要有泛型

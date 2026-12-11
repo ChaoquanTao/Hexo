@@ -2,6 +2,7 @@
 title: 浅谈Go的GMP模型
 date: 2026-05-03 16:00:00
 categories: Go
+abbrlink: "67815ea4"
 ---
 
 #### 为什么需要 GMP？

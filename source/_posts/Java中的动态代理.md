@@ -3,6 +3,7 @@ title: Java中的动态代理
 date: 2020-02-16 17:41:44
 tags: 动态代理
 categories: Java
+abbrlink: "6b6276b4"
 ---
 
 > 最近在看Spring中的AOP, 其实现主要是靠动态代理，所以打算先了解一下动态代理。

@@ -2,6 +2,7 @@
 title: Linux supervise
 categories: Linux
 date: 2021-08-31 23:00:00
+abbrlink: "1fbe640e"
 ---
 
 > 今天工作中遇到一个命令svc，可以用于优雅杀死进程。本着啥都不会的精神，刨根问题一哈。

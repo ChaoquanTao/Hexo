@@ -2,6 +2,7 @@
 title: 从第一性原理理解NUMA
 date: 2026-05-10 09:00:00
 categories: 操作系统
+abbrlink: "ef878973"
 ---
 
 # 从第一性原理理解 NUMA

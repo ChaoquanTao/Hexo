@@ -4,6 +4,7 @@ date: 2019-11-11 14:34:02
 updated: 2019-11-11 14:34:02
 tags: 多线程
 categories: 多线程
+abbrlink: "404a391a"
 ---
 
 #### 继承`Thread`类

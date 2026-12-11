@@ -9,6 +9,7 @@ tags:
   - LD_PRELOAD
 categories: 云原生
 title: GPU虚拟化（二）：HAMi 与 HAMi-core 原理
+abbrlink: "570e783e"
 ---
 
 ## 一、承接上篇：在 Kubernetes 里，我们需要怎样的 GPU 切分？

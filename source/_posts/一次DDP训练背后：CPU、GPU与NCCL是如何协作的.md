@@ -8,6 +8,7 @@ tags:
   - CUDA
 categories: AI基础设施
 title: 一次 DDP 训练背后：CPU、GPU 与 NCCL 是如何协作的
+abbrlink: "5645b72b"
 ---
 
 # 一次 DDP 训练背后：CPU、GPU 与 NCCL 是如何协作的

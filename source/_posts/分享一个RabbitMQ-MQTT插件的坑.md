@@ -2,6 +2,7 @@
 title: 分享一个RabbitMQ MQTT插件的坑
 date: 2024-05-25 12:00:00
 categories: MQ
+abbrlink: "47e576a5"
 ---
 
 

@@ -2,6 +2,7 @@
 title: 聊一聊linux中的tc命令
 date: 2023-05-25 21:00:00
 categories: Linux
+abbrlink: "0b67a0d3"
 ---
 
 >最近杂事太多，又是组织架构调整，又是换工作，最近终于有空能写下这边文章了。

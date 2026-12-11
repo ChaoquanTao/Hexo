@@ -10,6 +10,7 @@ tags:
   - Firecracker
   - Kata Containers
   - 云原生
+abbrlink: "1215b9ad"
 ---
 
 # Agent Sandbox（二）：常见的 Agent Sandbox 技术，深入 gVisor 与 KVM
