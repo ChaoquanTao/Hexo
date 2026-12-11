@@ -2,7 +2,7 @@ import baseline from './baseline.json' with { type: 'json' };
 
 // 2024-01-01T00:00:00Z — safe positive startAt timestamp for all Umami versions
 const STATS_START_AT = 1704067200000;
-const STATS_CACHE_SECONDS = 120;
+const STATS_CACHE_SECONDS = 30;
 
 let cachedToken = null;
 let cachedTokenAt = 0;
@@ -14,16 +14,19 @@ function extractNumber(v) {
   return Number(v?.value ?? v) || 0;
 }
 
-function getBaselinePageViews(rawPath) {
-  if (!rawPath) return 0;
-  let decoded = rawPath;
+function decodePath(rawPath) {
+  if (!rawPath) return '';
   try {
-    decoded = decodeURI(rawPath);
+    return decodeURI(rawPath);
   } catch {
-    // keep rawPath if malformed
+    return rawPath;
   }
-  if (baseline.pages[decoded] != null) return baseline.pages[decoded];
-  const withSlash = decoded.endsWith('/') ? decoded : `${decoded}/`;
+}
+
+function getBaselinePageViews(decodedPath) {
+  if (!decodedPath) return 0;
+  if (baseline.pages[decodedPath] != null) return baseline.pages[decodedPath];
+  const withSlash = decodedPath.endsWith('/') ? decodedPath : `${decodedPath}/`;
   if (baseline.pages[withSlash] != null) return baseline.pages[withSlash];
   return 0;
 }
@@ -101,6 +104,7 @@ function jsonResponse(body, maxAge = STATS_CACHE_SECONDS) {
 async function handleStats(request, env, ctx) {
   const url = new URL(request.url);
   const rawPath = url.searchParams.get('path') || '';
+  const decodedPath = decodePath(rawPath);
 
   const cache = caches.default;
   const cacheKey = new Request(url.toString(), { method: 'GET' });
@@ -109,7 +113,7 @@ async function handleStats(request, env, ctx) {
 
   const baseSitePv = baseline.site?.pv || 0;
   const baseSiteUv = baseline.site?.uv || 0;
-  const basePagePv = rawPath ? getBaselinePageViews(rawPath) : null;
+  const basePagePv = decodedPath ? getBaselinePageViews(decodedPath) : null;
 
   const configured = Boolean(
     env.UMAMI_URL &&
@@ -121,7 +125,7 @@ async function handleStats(request, env, ctx) {
     return jsonResponse(
       {
         site: { pv: baseSitePv, uv: baseSiteUv },
-        ...(rawPath ? { page: { pv: basePagePv } } : {}),
+        ...(decodedPath ? { page: { pv: basePagePv } } : {}),
         source: 'baseline',
       },
       30
@@ -130,7 +134,7 @@ async function handleStats(request, env, ctx) {
 
   try {
     const tasks = [fetchUmamiStats(env, '')];
-    if (rawPath) tasks.push(fetchUmamiStats(env, rawPath));
+    if (decodedPath) tasks.push(fetchUmamiStats(env, decodedPath));
     const [siteStats, pageStats] = await Promise.all(tasks);
 
     const payload = {
@@ -138,7 +142,7 @@ async function handleStats(request, env, ctx) {
         pv: baseSitePv + siteStats.pv,
         uv: baseSiteUv + siteStats.uv,
       },
-      ...(rawPath ? { page: { pv: basePagePv + (pageStats?.pv || 0) } } : {}),
+      ...(decodedPath ? { page: { pv: basePagePv + (pageStats?.pv || 0) } } : {}),
       source: 'umami',
     };
 
@@ -150,7 +154,7 @@ async function handleStats(request, env, ctx) {
     return jsonResponse(
       {
         site: { pv: baseSitePv, uv: baseSiteUv },
-        ...(rawPath ? { page: { pv: basePagePv } } : {}),
+        ...(decodedPath ? { page: { pv: basePagePv } } : {}),
         source: 'baseline-fallback',
       },
       30
